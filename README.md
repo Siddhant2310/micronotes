@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # MicroNotes
 
 MicroNotes is a beginner-friendly full-stack note-taking app built with React, Vite, Node.js, and Express. It allows users to create and view notes stored in a simple in-memory array on the server.
@@ -57,3 +58,7 @@ README.md
 ## Screenshots
 
 Add screenshots here after you run the app locally.
+=======
+# micronotes
+A lightweight full-stack notes application developed with React (Vite) and Express. Notes are stored in memory and accessed through a REST API.
+>>>>>>> 3998bb776659f639f6f752a33eff590c624e257b
